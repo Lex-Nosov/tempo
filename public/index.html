@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#4779de" />
+    <title>Tempo — задачи и календарь</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <aside id="rail" aria-label="Разделы"></aside>
+    <aside id="sidebar"></aside>
+    <div id="sidebar-shade"></div>
+    <main id="main">
+      <header id="header"></header>
+      <div id="content"></div>
+    </main>
+    <aside id="details" hidden aria-label="Детали задачи"></aside>
+    <dialog id="small-dialog">
+      <form id="small-form">
+        <div class="dialog-heading">
+          <h2 id="dialog-title"></h2>
+          <button
+            type="button"
+            id="dialog-close"
+            class="icon-button"
+            aria-label="Закрыть"
+          >
+            ×
+          </button>
+        </div>
+        <label id="dialog-label"
+          >Название<input
+            id="dialog-input"
+            required
+            maxlength="80"
+            autocomplete="off" /></label
+        ><label id="dialog-color-label"
+          >Цвет<input type="color" id="dialog-color" value="#4779de"
+        /></label>
+        <div class="dialog-actions">
+          <button type="submit" class="primary">Создать</button>
+        </div>
+      </form>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <div id="reminders" aria-live="polite"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

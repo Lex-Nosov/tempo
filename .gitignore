@@ -1,0 +1,17 @@
+# Personal data and local backups
+/data/
+/work/
+/backups/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.backup
+*.bak
+.env
+.env.*
+!.env.example
+# Local environment
+node_modules/
+.DS_Store
+*.log

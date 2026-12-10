@@ -1,0 +1,14 @@
+{
+  "name": "tempo-local",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test.mjs"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "description": "Local-first task manager with calendar, SQLite, focus timer and habit tracking"
+}
